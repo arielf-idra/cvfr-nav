@@ -1,0 +1,16 @@
+{
+ "cycle": "2613",
+ "effective": "2026-12-24",
+ "expires": "2027-01-21",
+ "builtAt": "2026-12-26T21:51:52Z",
+ "index": "2613/index.json",
+ "count": 666,
+ "next": {
+  "cycle": "2701",
+  "effective": "2027-01-21",
+  "expires": "2027-02-18",
+  "builtAt": "2026-12-29T17:23:09Z",
+  "index": "2701/index.json",
+  "count": 670
+ }
+}

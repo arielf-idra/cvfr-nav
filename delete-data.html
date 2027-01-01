@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CVFR Nav — Delete your data</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#6e6e73; --link:#0066cc; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --bg:#1c1c1e; --muted:#a1a1a6; --link:#4da3ff; } }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--fg);
+         background: var(--bg); margin: 0; padding: 32px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 8px; } h2 { font-size: 20px; margin-top: 32px; }
+  a { color: var(--link); } code { font-size: 15px; }
+  nav { margin-bottom: 24px; color: var(--muted); font-size: 15px; }
+  nav a { margin-right: 16px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body><main>
+<nav><a href="./">CVFR Nav</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<h1 id="how-to-delete-your-cvfr-nav-data">How to delete your CVFR Nav data</h1>
+<p>CVFR Nav keeps no account with the developer: there is nothing to close. What the app holds is on
+your own devices, in your own iCloud or Google Drive, and — only when you share a flight live — in the
+share's records. Each is deleted as below; the <a href="privacy.html">privacy policy</a> says what each one
+is. Questions and requests: <a href="mailto:cvfr.support@idra-tech.io">cvfr.support@idra-tech.io</a> (answered within one month).</p>
+<h2 id="in-the-app-on-any-platform">In the app, on any platform</h2>
+<ul>
+<li><strong>A flight</strong>: Flights → the flight → <strong>Delete flight</strong>. With sync on it is deleted on all your
+  devices, with its approach debrief and its copy in your iCloud or Drive.</li>
+<li><strong>A plan</strong>: Plans → the plan → <strong>Delete plan</strong> — on all your devices the same way.</li>
+<li><strong>A live-share link</strong>: Settings → Share live → <strong>Your shared flights</strong> → the link → <strong>Delete link</strong>
+  (asked first). The share's records — the positions, the photos, the picture — are deleted, and the
+  link then shows "not shared". Ending a share keeps its page; only Delete link removes it.</li>
+<li><strong>Pilot details, aircraft records and settings</strong>: edit or clear them in Settings; an aircraft record
+  is deleted from its page (deleted on all your devices).</li>
+</ul>
+<h2 id="iphone-and-ipad">iPhone and iPad</h2>
+<ol>
+<li>Delete what you want gone in the app (above) while <strong>Sync flights and plans with iCloud</strong> is still
+   on, so the copies on your other devices go too.</li>
+<li>The iCloud copies — the flights' folder in your iCloud Drive and the flights' records in your iCloud
+   private database — are stored by Apple under your Apple Account; the developer cannot read or delete
+   them. Beyond deleting in the app, you can remove all of CVFR Nav's iCloud data in iOS Settings →
+   your name → iCloud → the storage of your apps → CVFR Nav.</li>
+<li>Removing the app deletes everything on the device: flights, cockpit audio, plans, settings, the
+   diagnostic log. The iCloud copies stay until you delete them (step 2), and a live-share link stays
+   until you delete it: install the app again, signed in to the same Apple Account, and delete it from
+   Your shared flights.</li>
+</ol>
+<h2 id="android">Android</h2>
+<ol>
+<li>Delete what you want gone in the app (above) while <strong>Sync plans with Google Drive</strong> is still on, so
+   the copies in your Drive and on your other devices go too.</li>
+<li>Settings → Data and about → <strong>Sign out</strong> gives CVFR Nav's Drive permission back to Google and empties
+   the phone's copy of your other devices' files. The hidden app-data folder in your Google Drive (plans,
+   pilot details, aircraft, settings, the last 12 months' flight records, the introductory-period note)
+   is stored by Google under your Google account; the developer cannot read or delete it. Delete it in
+   the Drive app → Settings → <strong>Manage apps</strong> → CVFR Nav → <strong>Delete hidden app data</strong>, or remove
+   CVFR Nav's access on your Google account's <a href="https://myaccount.google.com/permissions">third-party access page</a>.</li>
+<li>Uninstalling the app deletes everything on the phone: flights, cockpit audio, plans, settings, the
+   signing key, the diagnostic log. The Drive folder stays until you delete it (step 2), and a
+   live-share link stays until you delete it: install the app again, sign in to the same Google
+   account, and delete it from Your shared flights.</li>
+</ol>
+<h2 id="the-web-planner">The web planner</h2>
+<p><strong>Sign out</strong> in the page gives Google's or Apple's permission back and clears what the page kept in
+the browser. The planning file it wrote is in the same iCloud private database or Drive app-data
+folder as the apps' and goes with them (above). The page's usage statistics are anonymous and cannot
+be found by person.</p>
+<h2 id="a-shared-flight-you-appear-on">A shared flight you appear on</h2>
+<p>Any pilot, or anyone shown on a shared flight (in a photo, for example), may ask the developer to
+delete that shared flight: write to <a href="mailto:cvfr.support@idra-tech.io">cvfr.support@idra-tech.io</a> with its link, or say which flight it
+is. The share's records are deleted within 30 days, and the link then shows "not shared". Copies
+others made of the page — a screenshot, a saved photo — are theirs, and are not reached.</p>
+<h2 id="what-the-developer-holds-and-deletes-on-request">What the developer holds, and deletes on request</h2>
+<ul>
+<li><strong>Recorded flights sent from test builds</strong> (TestFlight and Google Play internal testing, while
+  "Send recordings to the developer" is on): kept up to 12 months, deleted sooner on request. The App
+  Store and Google Play production versions send none.</li>
+<li><strong>Emails you send to support</strong>: deleted on request.</li>
+<li>The developer's services keep nothing about you (their host keeps short-lived request logs), and
+  CVFR Nav Video keeps what it holds on your own computer only — Sign out or uninstall deletes it.</li>
+</ul>
+<p>To ask for any of these, or for access to or a copy of the data the developer holds about you, write to
+<a href="mailto:cvfr.support@idra-tech.io">cvfr.support@idra-tech.io</a>.</p>
+<footer>CVFR Nav — an assistance tool for VFR pilots in Israel. Not affiliated with or endorsed by the
+Civil Aviation Authority of Israel. Contact: <a href="mailto:cvfr.support@idra-tech.io">cvfr.support@idra-tech.io</a><br>
+© 2026 idra Technologies Ltd. All rights reserved.</footer>
+</main></body>
+</html>
